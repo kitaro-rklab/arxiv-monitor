@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 import os
-translator = deepl.Translator(os.environ["DEEPL_API_KEY"])
+translator = deepl.DeepLClient(os.environ["DEEPL_API_KEY"])
 
 from bs4 import BeautifulSoup
 
